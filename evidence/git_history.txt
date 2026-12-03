@@ -1,0 +1,4 @@
+84b1cfd Record Windows database performance benchmark
+2c9dbf2 Verify all 53 regression tests on Windows
+50d24fe Fix SQLite benchmark file cleanup on Windows
+5d3dd6b Import Riverside Medical Centre application
