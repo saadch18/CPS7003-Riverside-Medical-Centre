@@ -1,0 +1,216 @@
+{
+  "counts": {
+    "patients": 120,
+    "professionals": 100,
+    "services": 100,
+    "appointments": 400,
+    "appointment_records": 219
+  },
+  "statuses": {
+    "booked": 111,
+    "cancelled": 31,
+    "completed": 243,
+    "no_show": 15
+  },
+  "user_accounts": 0,
+  "integrity": "ok",
+  "foreign_key_violations": [],
+  "daily_schedule": [
+    {
+      "id": 281,
+      "starts": "2026-12-01T09:00",
+      "ends": "2026-12-01T09:20",
+      "patient": "SYN-061",
+      "professional": "Daniel Bennett",
+      "service": "Preventive care consultation",
+      "status": "booked"
+    },
+    {
+      "id": 282,
+      "starts": "2026-12-01T09:45",
+      "ends": "2026-12-01T10:00",
+      "patient": "SYN-062",
+      "professional": "Grace Bennett",
+      "service": "Preventive care follow-up",
+      "status": "booked"
+    },
+    {
+      "id": 283,
+      "starts": "2026-12-01T10:30",
+      "ends": "2026-12-01T11:00",
+      "patient": "SYN-063",
+      "professional": "Zain Bennett",
+      "service": "Preventive care assessment",
+      "status": "booked"
+    },
+    {
+      "id": 284,
+      "starts": "2026-12-01T11:15",
+      "ends": "2026-12-01T11:35",
+      "patient": "SYN-064",
+      "professional": "Amelia Bennett",
+      "service": "Preventive care review",
+      "status": "booked"
+    },
+    {
+      "id": 285,
+      "starts": "2026-12-01T12:00",
+      "ends": "2026-12-01T12:15",
+      "patient": "SYN-065",
+      "professional": "Oliver Bennett",
+      "service": "Preventive care advice",
+      "status": "booked"
+    },
+    {
+      "id": 286,
+      "starts": "2026-12-01T12:45",
+      "ends": "2026-12-01T13:05",
+      "patient": "SYN-066",
+      "professional": "Noah Reed",
+      "service": "General health consultation",
+      "status": "booked"
+    },
+    {
+      "id": 287,
+      "starts": "2026-12-01T13:30",
+      "ends": "2026-12-01T13:45",
+      "patient": "SYN-067",
+      "professional": "Maya Reed",
+      "service": "General health follow-up",
+      "status": "cancelled"
+    },
+    {
+      "id": 288,
+      "starts": "2026-12-01T14:15",
+      "ends": "2026-12-01T14:45",
+      "patient": "SYN-068",
+      "professional": "Leo Reed",
+      "service": "General health assessment",
+      "status": "booked"
+    }
+  ],
+  "staff_activity": [
+    {
+      "name": "Adam Morgan",
+      "appointments": 5,
+      "completed": 3,
+      "avg_minutes": 15.0
+    },
+    {
+      "name": "Adam Reed",
+      "appointments": 5,
+      "completed": 3,
+      "avg_minutes": 15.0
+    },
+    {
+      "name": "Amelia Reed",
+      "appointments": 5,
+      "completed": 2,
+      "avg_minutes": 15.0
+    },
+    {
+      "name": "Daniel Morgan",
+      "appointments": 5,
+      "completed": 2,
+      "avg_minutes": 20.0
+    },
+    {
+      "name": "Daniel Reed",
+      "appointments": 5,
+      "completed": 3,
+      "avg_minutes": 15.0
+    },
+    {
+      "name": "Eva Morgan",
+      "appointments": 5,
+      "completed": 2,
+      "avg_minutes": 30.0
+    },
+    {
+      "name": "Eva Reed",
+      "appointments": 5,
+      "completed": 2,
+      "avg_minutes": 20.0
+    },
+    {
+      "name": "Grace Morgan",
+      "appointments": 5,
+      "completed": 3,
+      "avg_minutes": 15.0
+    },
+    {
+      "name": "Grace Reed",
+      "appointments": 5,
+      "completed": 2,
+      "avg_minutes": 30.0
+    },
+    {
+      "name": "Isla Reed",
+      "appointments": 5,
+      "completed": 3,
+      "avg_minutes": 15.0
+    }
+  ],
+  "repeat_visits": [
+    {
+      "code": "SYN-003",
+      "visits": 3,
+      "first_visit": "2026-10-27T10:30",
+      "last_visit": "2026-11-23T13:30"
+    },
+    {
+      "code": "SYN-004",
+      "visits": 3,
+      "first_visit": "2026-10-27T11:15",
+      "last_visit": "2026-11-23T14:15"
+    },
+    {
+      "code": "SYN-005",
+      "visits": 3,
+      "first_visit": "2026-10-27T12:00",
+      "last_visit": "2026-11-24T09:00"
+    },
+    {
+      "code": "SYN-006",
+      "visits": 3,
+      "first_visit": "2026-10-27T12:45",
+      "last_visit": "2026-11-24T09:45"
+    },
+    {
+      "code": "SYN-007",
+      "visits": 3,
+      "first_visit": "2026-10-27T13:30",
+      "last_visit": "2026-11-24T10:30"
+    },
+    {
+      "code": "SYN-009",
+      "visits": 3,
+      "first_visit": "2026-10-28T09:00",
+      "last_visit": "2026-11-24T12:00"
+    },
+    {
+      "code": "SYN-011",
+      "visits": 3,
+      "first_visit": "2026-10-28T10:30",
+      "last_visit": "2026-11-24T13:30"
+    },
+    {
+      "code": "SYN-012",
+      "visits": 3,
+      "first_visit": "2026-10-28T11:15",
+      "last_visit": "2026-11-24T14:15"
+    },
+    {
+      "code": "SYN-013",
+      "visits": 3,
+      "first_visit": "2026-10-28T12:00",
+      "last_visit": "2026-11-25T09:00"
+    },
+    {
+      "code": "SYN-016",
+      "visits": 3,
+      "first_visit": "2026-10-28T14:15",
+      "last_visit": "2026-11-25T11:15"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Python 3.13.5
+SQLite 3.46.1
+Platform: Linux (x86_64)
+GUI: Tkinter with Xvfb virtual display
+Command: xvfb-run -a python -m unittest discover -v
+Exit status: 0
+Windows: launcher inspected; native execution not performed.

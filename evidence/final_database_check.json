@@ -1,0 +1,11 @@
+{
+  "patients": 120,
+  "professionals": 100,
+  "services": 100,
+  "appointments": 400,
+  "appointment_records": 219,
+  "users": 0,
+  "integrity": "ok",
+  "foreign_key_violations": 0,
+  "email_com": 120
+}

@@ -1,0 +1,26 @@
+{
+  "python": "3.13.5",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "sqlite": "3.46.1",
+  "tk": 8.6,
+  "counts": {
+    "patients": 120,
+    "professionals": 100,
+    "services": 100,
+    "appointments": 400,
+    "appointment_records": 219
+  },
+  "statuses": {
+    "booked": 111,
+    "cancelled": 31,
+    "completed": 243,
+    "no_show": 15
+  },
+  "integrity": "ok",
+  "foreign_key_violations": 0,
+  "overlapping_appointments": 0,
+  "invalid_outcome_links": 0,
+  "precreated_accounts": 0,
+  "clinical_rows": 939,
+  "email_domain_com": 120
+}

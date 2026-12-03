@@ -1,0 +1,64 @@
+Final QA: 30 core tests + 22 regression tests (separate runs).
+test_auth (test_clinic.Tests.test_auth) ... ok
+test_bad_date (test_clinic.Tests.test_bad_date) ... ok
+test_bad_duration (test_clinic.Tests.test_bad_duration) ... ok
+test_boundary (test_clinic.Tests.test_boundary) ... ok
+test_crud (test_clinic.Tests.test_crud) ... ok
+test_duplicate (test_clinic.Tests.test_duplicate) ... ok
+test_fk (test_clinic.Tests.test_fk) ... ok
+test_injection (test_clinic.Tests.test_injection) ... ok
+test_overlap (test_clinic.Tests.test_overlap) ... ok
+test_patient_overlap (test_clinic.Tests.test_patient_overlap) ... ok
+test_queries (test_clinic.Tests.test_queries) ... ok
+test_reader (test_clinic.Tests.test_reader) ... ok
+test_record_status (test_clinic.Tests.test_record_status) ... ok
+test_record_unique (test_clinic.Tests.test_record_unique) ... ok
+test_restrict_delete (test_clinic.Tests.test_restrict_delete) ... ok
+test_counts_and_contacts (test_expanded.ExpandedTests.test_counts_and_contacts) ... ok
+test_crud_workflow (test_expanded.ExpandedTests.test_crud_workflow) ... ok
+test_integrity (test_expanded.ExpandedTests.test_integrity) ... ok
+test_reports (test_expanded.ExpandedTests.test_reports) ... ok
+test_validation (test_expanded.ExpandedTests.test_validation) ... ok
+test_appointment_form (test_gui.GuiTests.test_appointment_form) ... ok
+test_appointment_search_and_filter (test_gui.GuiTests.test_appointment_search_and_filter) ... ok
+test_invalid_time_and_recovery (test_gui.GuiTests.test_invalid_time_and_recovery) ... ok
+test_linked_delete_message (test_gui.GuiTests.test_linked_delete_message) ... ok
+test_new_patient_delete (test_gui.GuiTests.test_new_patient_delete) ... ok
+test_reader_navigation (test_gui.GuiTests.test_reader_navigation) ... ok
+test_reports (test_gui.GuiTests.test_reports) ... ok
+test_selection_buttons (test_gui.GuiTests.test_selection_buttons) ... ok
+test_service_editor_crud (test_gui.GuiTests.test_service_editor_crud) ... ok
+test_setup_and_dashboard (test_gui.GuiTests.test_setup_and_dashboard) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 11.197s
+
+OK
+
+test_appointment_crud_ui (test_qa.ExpandedGuiQA.test_appointment_crud_ui) ... ok
+test_appointment_record_crud_ui (test_qa.ExpandedGuiQA.test_appointment_record_crud_ui) ... ok
+test_every_page_and_table (test_qa.ExpandedGuiQA.test_every_page_and_table) ... ok
+test_invalid_login_ui (test_qa.ExpandedGuiQA.test_invalid_login_ui) ... ok
+test_patient_edit_ui (test_qa.ExpandedGuiQA.test_patient_edit_ui) ... ok
+test_professional_crud_ui (test_qa.ExpandedGuiQA.test_professional_crud_ui) ... ok
+test_reader_and_logout (test_qa.ExpandedGuiQA.test_reader_and_logout) ... ok
+test_recorded_appointment_editor_is_locked (test_qa.ExpandedGuiQA.test_recorded_appointment_editor_is_locked) ... ok
+test_report_invalidation_and_recovery (test_qa.ExpandedGuiQA.test_report_invalidation_and_recovery) ... ok
+test_user_management_create_ui (test_qa.ExpandedGuiQA.test_user_management_create_ui) ... ok
+test_access_matrix (test_qa.IntegrityQA.test_access_matrix) ... ok
+test_concurrent_booking (test_qa.IntegrityQA.test_concurrent_booking) ... ok
+test_concurrent_first_account (test_qa.IntegrityQA.test_concurrent_first_account) ... ok
+test_contact_validation (test_qa.IntegrityQA.test_contact_validation) ... ok
+test_date_overflow (test_qa.IntegrityQA.test_date_overflow) ... ok
+test_duplicate_account_and_hash (test_qa.IntegrityQA.test_duplicate_account_and_hash) ... ok
+test_duration_is_preserved (test_qa.IntegrityQA.test_duration_is_preserved) ... ok
+test_followup_trigger (test_qa.IntegrityQA.test_followup_trigger) ... ok
+test_invalid_inputs_rollback (test_qa.IntegrityQA.test_invalid_inputs_rollback) ... ok
+test_outcome_cannot_be_reassigned (test_qa.IntegrityQA.test_outcome_cannot_be_reassigned) ... ok
+test_recorded_appointment_cannot_move (test_qa.IntegrityQA.test_recorded_appointment_cannot_move) ... ok
+test_unrecorded_appointment_can_reschedule (test_qa.IntegrityQA.test_unrecorded_appointment_can_reschedule) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 11.798s
+
+OK
