@@ -1,5 +1,5 @@
 # Riverside Medical Centre
-CPS7003 – Database Systems
+CPS7003 - Database Systems
 
 Requires Python 3.10 or later with Tkinter. No additional packages are needed.
 
