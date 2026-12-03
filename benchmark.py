@@ -1,12 +1,13 @@
 """Isolated synthetic benchmark; does not alter the application database."""
 import sqlite3, time, statistics, json
+from contextlib import closing
 from datetime import datetime, timedelta
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 def benchmark():
     with TemporaryDirectory() as tmp:
-        with sqlite3.connect(Path(tmp) / 'bench.db') as db:
+        with closing(sqlite3.connect(Path(tmp) / 'bench.db')) as db, db:
             db.execute('CREATE TABLE appointments(id INTEGER PRIMARY KEY,professional_id INTEGER,starts TEXT)')
             base = datetime(2026, 1, 1)
             db.executemany('INSERT INTO appointments(professional_id,starts) VALUES(?,?)', ((i % 100 + 1, (base + timedelta(minutes=i * 10)).isoformat(timespec='minutes')) for i in range(100000)))
