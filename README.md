@@ -12,4 +12,4 @@ Benchmark: `python benchmark.py`
 
 The database contains fictional records.  This is a local academic application, not production healthcare software.  
 
- 
+SQLite database is automatically created on first launch and populated with 939 fictional records.
