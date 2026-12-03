@@ -1,0 +1,21 @@
+{
+  "sqlite": "3.50.4",
+  "rows_in_table": 100000,
+  "repetitions": 50,
+  "before": {
+    "plan": [
+      "SCAN appointments",
+      "USE TEMP B-TREE FOR ORDER BY"
+    ],
+    "median_ms": 3.905,
+    "rows": 15
+  },
+  "after": {
+    "plan": [
+      "SEARCH appointments USING COVERING INDEX idx_appt_prof_start (professional_id=? AND starts>? AND starts<?)"
+    ],
+    "median_ms": 0.0096,
+    "rows": 15
+  },
+  "identical_results": true
+}
